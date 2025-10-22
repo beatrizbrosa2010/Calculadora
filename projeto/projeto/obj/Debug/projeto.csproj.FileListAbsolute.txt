@@ -1,0 +1,6 @@
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto\obj\Debug\projeto.csproj.AssemblyReference.cache
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto\obj\Debug\projeto.csproj.SuggestedBindingRedirects.cache
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto\obj\Debug\projeto.Form1.resources
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto\obj\Debug\projeto.Properties.Resources.resources
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto\obj\Debug\projeto.csproj.GenerateResource.cache
+C:\Users\Senai.CATEAS21104172\Downloads\projeto\projeto\obj\Debug\projeto.csproj.CoreCompileInputs.cache
